@@ -1,0 +1,3 @@
+export function PolicyPage({ title, intro, sections }: { title: string; intro: string; sections: { heading: string; body: string }[] }) {
+  return <main className="page-wrap"><div className="page-intro"><p className="eyebrow">STORE INFORMATION</p><h1>{title}.</h1><p>{intro}</p></div><article className="policy-content"><div className="notice-box">This is a starter policy page. The store owner must replace these notes with the actual business terms, contact details, and applicable legal requirements before accepting orders.</div>{sections.map((section) => <section key={section.heading}><h2>{section.heading}</h2><p>{section.body}</p></section>)}</article></main>;
+}
